@@ -32,7 +32,9 @@ website:
 
 format:
   html:
-    theme: [darkly, dark.scss, styles.scss]
+    theme:
+      dark: [darkly, dark.scss, styles.scss]
+      light: [flatly, light.scss, styles.scss]
     toc: false
     page-layout: full
     smooth-scroll: true
